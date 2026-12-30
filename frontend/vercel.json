@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "angular",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/explore-the-india-client/browser",
+  "rewrites": [
+    { "source": "/places", "destination": "/index.html" },
+    { "source": "/places/:id", "destination": "/index.html" },
+    { "source": "/login/:role", "destination": "/index.html" },
+    { "source": "/register/:role", "destination": "/index.html" },
+    { "source": "/favourites", "destination": "/index.html" },
+    { "source": "/admin", "destination": "/index.html" }
+  ]
+}

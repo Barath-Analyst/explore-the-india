@@ -39,7 +39,7 @@ Responsive tourism discovery app built with Angular 22, ASP.NET Core 10, EF Core
 
 ## Vercel frontend deployment
 
-The root `vercel.json` builds the Angular app from `frontend/`, publishes its browser output, and rewrites SPA routes to `index.html`. Connect the GitHub repository to Vercel with the repository root as the project root; the build settings are supplied by `vercel.json`.
+The root `vercel.json` builds the Angular app from `frontend/`, publishes its browser output, and rewrites SPA routes to `index.html`. You can set the Vercel Project Root Directory to the repository root or `frontend/`; the matching Vercel configuration in that directory provides the appropriate build/output paths. After changing project settings or pushing a configuration change, trigger a fresh Vercel deployment from the `main` branch.
 
 Vercel hosts the Angular frontend only. The ASP.NET API and SQL Server database must also be deployed to internet-accessible hosting before authentication, place data, reviews, favourites, and image uploads work for visitors. The local Angular proxy is development-only. When the API is deployed, point the frontend API requests at its HTTPS address and configure API CORS to allow `https://explore-the-india.vercel.app`.
 
