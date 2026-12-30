@@ -1,0 +1,26 @@
+# .NET build output and local tooling
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Angular build output and dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+
+# Local image uploads
+wwwroot/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db

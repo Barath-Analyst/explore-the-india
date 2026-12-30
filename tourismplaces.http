@@ -1,0 +1,11 @@
+@tourismplaces_HostAddress = http://localhost:5195
+
+GET {{tourismplaces_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{tourismplaces_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
