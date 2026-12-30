@@ -37,6 +37,12 @@ Responsive tourism discovery app built with Angular 22, ASP.NET Core 10, EF Core
 
 6. Open `http://localhost:4200`. The Angular development proxy forwards `/api` requests to the API.
 
+## Vercel frontend deployment
+
+The root `vercel.json` builds the Angular app from `frontend/`, publishes its browser output, and rewrites SPA routes to `index.html`. Connect the GitHub repository to Vercel with the repository root as the project root; the build settings are supplied by `vercel.json`.
+
+Vercel hosts the Angular frontend only. The ASP.NET API and SQL Server database must also be deployed to internet-accessible hosting before authentication, place data, reviews, favourites, and image uploads work for visitors. The local Angular proxy is development-only. When the API is deployed, point the frontend API requests at its HTTPS address and configure API CORS to allow `https://explore-the-india.vercel.app`.
+
 ## Checks
 
 ```powershell
